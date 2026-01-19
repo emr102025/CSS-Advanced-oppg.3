@@ -42,9 +42,10 @@ a {
   justify-content: center;
   align-items: center;
   position: relative;
-  animation: stemSway 3s 6s ease-in-out infinite alternate;
+  animation: stemSway 5s 6s ease-in-out infinite alternate;
   transform-origin: bottom center;
 }
+
 /*
 ------------------------------------------------------ FLOWER ------------------------------------------------------
 */
@@ -285,6 +286,7 @@ a {
   50% {
     transform: rotate(-3deg);
   }
+
   100% {
     transform: rotate(3deg);
   }
