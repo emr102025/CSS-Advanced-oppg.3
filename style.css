@@ -18,11 +18,20 @@ main {
 }
 
 header {
-  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80px;
   background-color: pink;
   width: 100%;
   padding-top: 5px;
   border-bottom: 2px solid rgb(209, 143, 154);
+  gap: 20px;
+}
+img {
+  height: 60px;
+  border: solid black 1px;
+  border-radius: 15px;
 }
 
 footer {
@@ -31,6 +40,7 @@ footer {
   width: 100%;
   padding-top: 15px;
   border-top: 2px solid rgb(209, 143, 154);
+  margin-top: -30px;
 }
 a {
   text-decoration: none;
@@ -199,6 +209,8 @@ a {
 .demo-btn:hover {
   background-color: rgb(209, 143, 154);
   border: 3px solid rgb(104, 35, 48);
+  padding: 25px 45px;
+  margin-top: 60px;
 }
 
 .demo-btn:active {
